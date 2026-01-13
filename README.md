@@ -1,16 +1,40 @@
-## Hi there 👋
+# 🌸 Perfil de Leah Ximena 🌸
 
-<!--
-**ibfk1024250132-sketch/ibfk1024250132-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **"La música, el deporte y el arte definen mi camino."**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👤 Información Personal
+- **Nombre:** Leah Ximena
+- **Edad:** 12 años 🎂
+- **Estudios:** [Instituto Bilingüe Frida Kahlo](ibfk.edu.mx) 🎓
+- **Colores Favoritos:** 
+  - 🩷 Rosa
+  - 💙 Azul
+  - 🤍 Blanco
+  - 🖤 Negro
+
+---
+
+## 🏐 Mis Pasiones & Hobbies
+
+### 🎻 Música y Arte
+*   **Violín:** Mi instrumento principal y forma de expresión.
+*   **Música:** Parte esencial de mi día a día.
+
+### 🏐 Deporte
+*   **Volleyball:** Mi deporte favorito. ¡Pasión por el juego en equipo!
+
+### 🐱 Mascotas
+*   **Gatos:** Amante de los michis y su compañía.
+
+---
+
+## ⛩️ Entretenimiento (Anime & Manga)
+Me encanta sumergirme en historias increíbles a través de:
+*   **Anime:** Disfrutando de la animación y tramas épicas.
+*   **Mangas:** Lectura constante de mis series favoritas.
+
+---
+
+## 🎨 Paleta de Estilo
