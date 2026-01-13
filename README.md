@@ -1,40 +1,60 @@
 # 🌸 Perfil de Leah Ximena 🌸
 
-> **"La música, el deporte y el arte definen mi camino."**
+> **"Dibujando mi propio camino entre notas de violín y páginas de manga."** 🎻🎨
 
 ---
 
-## 👤 Información Personal
+## 👤 Sobre Mí
 - **Nombre:** Leah Ximena
-- **Edad:** 12 años 🎂
-- **Estudios:** [Instituto Bilingüe Frida Kahlo](ibfk.edu.mx) 🎓
-- **Colores Favoritos:** 
-  - 🩷 Rosa
-  - 💙 Azul
-  - 🤍 Blanco
-  - 🖤 Negro
+- **Edad:** 12 años (2026) 🎂
+- **Colegio:** [Instituto Bilingüe Frida Kahlo](ibfk.edu.mx) 🎓
+- **Hobbies:** Tocar el **violín**, **dibujar** y **pintar**. 🖌️
+- **Colores:** 🩷 Rosa | 💙 Azul | 🤍 Blanco | 🖤 Negro
 
 ---
 
-## 🏐 Mis Pasiones & Hobbies
-
-### 🎻 Música y Arte
-*   **Violín:** Mi instrumento principal y forma de expresión.
-*   **Música:** Parte esencial de mi día a día.
-
-### 🏐 Deporte
-*   **Volleyball:** Mi deporte favorito. ¡Pasión por el juego en equipo!
-
-### 🐱 Mascotas
-*   **Gatos:** Amante de los michis y su compañía.
+## 🎮 Genshin Impact & Gaming
+Mis personajes favoritos de Teyvat:
+*   **Wanderer** (Scaramouche) 🌪️
+*   **Furina** 💧
+*   **Columbina** 🕊️
 
 ---
 
-## ⛩️ Entretenimiento (Anime & Manga)
-Me encanta sumergirme en historias increíbles a través de:
-*   **Anime:** Disfrutando de la animación y tramas épicas.
-*   **Mangas:** Lectura constante de mis series favoritas.
+## ⛩️ Anime & Manga Favorites
+### 🌟 Proyectos Destacados
+*   **Oshi no Ko:** Ruby Hoshino, Aqua, Kana Arima, Akane Kurokawa, Mem-Cho.
+*   **My Hero Academia:** Himiko Toga, Mina Ashido, Jiro Kyoka, Sero Hanta, Denki Kaminari, Bakugo Katsuki, Eijiro Kirishima.
+*   **Alien Stage:** Ivan & Till, Mizi & Sua. 🎤
+
+### 📚 Otros Títulos Imprescindibles
+*   🏐 **Haikyuu!** (Pasión por el Volleyball)
+*   👻 **Toilet Bound Hanako-kun**
+*   🕵️‍♂️ **Spy x Family**
+*   ⚔️ **Bleach** | **Demon Slayer** | **Naruto** | **One Piece**
 
 ---
 
-## 🎨 Paleta de Estilo
+## 🏳️‍🌈 Alice Oseman Universe
+*   **Obra:** [Heartstopper](aliceoseman.com) 🍂
+*   **Personajes:** Charlie Spring & Nick Nelson.
+
+---
+
+## 🏐 Deporte y Música
+*   **Volleyball:** Mi deporte favorito en la vida real y en el anime.
+*   **Instrumento:** El **violín** es mi voz musical.
+
+### 🎧 Playlist & Artistas
+*   **K-Pop:** [TWICE](twice.jype.com) & [NewJeans](www.newjeans.kr) 🐰
+*   **J-Pop:** [Ado](www.universal-music.co.jp) & [YOASOBI](www.yoasobi-music.jp) 🎙️
+
+---
+
+## 🐈 Mis Favoritos
+*   **Animales:** Gatos (los dueños de mi corazón). 🐾
+*   **Estética:** Una mezcla entre lo brillante del rosa/azul y la elegancia del blanco/negro.
+
+---
+*“Viviendo mi propia historia, un panel a la vez.”*
+
